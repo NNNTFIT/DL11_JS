@@ -1,0 +1,93 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #4e84b2;
+}
+.login {
+  width: 90%;
+  max-width: 500px;
+  padding: 50px;
+  border-radius: 10px;
+  background-color: #2b4e6a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+.login h1 {
+  font-size: 40px;
+  color: white;
+}
+.input {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+input {
+  width: 100%;
+  height: 36px;
+  border: 0;
+  background-color: transparent;
+  color: white;
+  font-size: 16px;
+  z-index: 999;
+}
+input:focus,input:valid {
+  outline: none;
+}
+label {
+  position: absolute;
+  color: cyan;
+  pointer-events: none;
+  top: 8px;
+  display: flex;
+  gap: 1px;
+}
+.char {
+  display: inline-block;
+  transition: 0.2s ease;
+}
+input:focus ~ label span, input:valid ~ label span{
+  transform: translateY(-25px);
+  font-size: 18px;
+}
+.bar {
+  width: 0px;
+  transition: all 0.5s ease;
+  align-self: center;
+}
+
+input:focus ~ .bar, input:valid ~ .bar {
+  width: 100%;
+  border-top: 1px solid cyan;
+  box-shadow: 0 0 15px cyan;
+}
+.btn {
+  cursor: pointer;
+  width: 100%;
+  height: 40px;
+  border-radius: 5px;
+  font-size: 18px;
+  border: 0;
+  background-color: #b0dbe1;
+}
+.login p {
+  font-weight: 600;
+  width: 100%;
+  color: white;
+  font-size: 16px;
+  text-align: center;
+}
+.login p span {
+  cursor: pointer;
+  color: #b0dbe1;
+}
